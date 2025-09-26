@@ -1,1 +1,1 @@
-[Sitemin linki](personal-blog-ten-rho.vercel.app)
+[Live Demo](https://personal-blog-ten-rho.vercel.app)
