@@ -1,1 +1,1 @@
-Sitemin linki : personal-blog-ten-rho.vercel.app
+[Sitemin linki](personal-blog-ten-rho.vercel.app)
